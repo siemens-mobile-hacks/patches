@@ -1,0 +1,15 @@
+;A75v41
+;Убрать отступ слева от названия пунктов в "Аксессуарах"
+;Remove the indentation from the left side of the item names in "Accessories"
+;(c) Romir0o
+;Version: 
+;PatchID: 11532
+;Details: https://patches.kibab.com/patches/details.php5?id=11532
+/*
+
+*/
+
+5D3DC: 4401AA02 FA002A03 ; Car Kit
+5D3EE: 4401AA02 FA002A03 ; Гарнитура
+;------------------------- end -------------------------
+

@@ -104600,6 +104600,16 @@
 				"ru": "Убрать отступ слева от названия пунктов в Настройках",
 				"en": "Remove the indentation from the left side of the item names in Settings"
 			}
+		},
+		"11532": {
+			"id": 11532,
+			"model": "A75v41",
+			"file": "A75v41/11532-Remove_indentation_in_Accessories.vkp",
+			"mtime": 1796749632000,
+			"title": {
+				"ru": "Убрать отступ слева от названия пунктов в \"Аксессуарах\"",
+				"en": "Remove the indentation from the left side of the item names in \"Accessories\""
+			}
 		}
 	}
 }
