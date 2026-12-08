@@ -90813,6 +90813,17 @@
 				"ru": "Воспроизведение видео",
 				"en": "Enable video playback"
 			}
+		},
+		"11529": {
+			"id": 11529,
+			"model": "C72v22",
+			"file": "C72v22/11529-ProSlide_addition.vkp",
+			"additionalFile": "C72v22/11529-ProSlide_addition.zip",
+			"mtime": 1796732580000,
+			"title": {
+				"ru": "Добавление меню и функций ProSlide из SL65",
+				"en": "Adding ProSlide functions and settings from SL65"
+			}
 		}
 	},
 	"SXG75v22": {
