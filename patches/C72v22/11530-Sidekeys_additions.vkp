@@ -1,0 +1,25 @@
+;C72v22
+;Включение функций боковых кнопок
+;Enable sidekeys functions
+;(c) ChatGPT 6.2 Astra
+;(p) kostett
+;Version: 1
+;PatchID: 11530
+;Details: https://patches.kibab.com/patches/details.php5?id=11530
+/*
+Патч предназначен для тех пользователей, кто перепрошил свой SL65 на прошивку C72v22 и хочет вернуть функциональность боковых кнопок.
+*/
+
+;C72v22
+; Siemens SL65 side keys on C72v22: handle short presses of +/- in standby.
+; Dispatch via native Fast Access Keys block 5425, slots 0x12 and 0x14.
+; Offsets relative to the 32 MiB flash. No EEPROM or filesystem edits.
+
+008DE04C: 062A1ED00FDC012A5BD0022A59D0032A 062A0DD00FDC013A012A5AD9032A57D8
+008DE05C: 01D0042A54D101205DF0A4EB21A0BAF2 01205DF0A8EB23A0BAF225F80222F0E1
+008DE06C: 22F80222EDE10C2A55D0142A0FD0152A 0122162128E10C2A55D053080A2B0ED0
+008DE07C: 0DD01A2A44D1FF39963941D001221B21 1A2A09D0092012210D3A03D0012A3FD1
+008DE08C: 04E1FF3996393BD00122162114E1 1F201421012253E201221B21FEE0
+
+;------------------------- end -------------------------
+

@@ -90824,6 +90824,16 @@
 				"ru": "Добавление меню и функций ProSlide из SL65",
 				"en": "Adding ProSlide functions and settings from SL65"
 			}
+		},
+		"11530": {
+			"id": 11530,
+			"model": "C72v22",
+			"file": "C72v22/11530-Sidekeys_additions.vkp",
+			"mtime": 1796734474000,
+			"title": {
+				"ru": "Включение функций боковых кнопок",
+				"en": "Enable sidekeys functions"
+			}
 		}
 	},
 	"SXG75v22": {
