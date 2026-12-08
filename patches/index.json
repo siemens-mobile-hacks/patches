@@ -90793,6 +90793,16 @@
 				"ru": "Патч для включения телефона С65/SL65",
 				"en": "Power-Up for C65/SL65"
 			}
+		},
+		"11527": {
+			"id": 11527,
+			"model": "C72v22",
+			"file": "C72v22/11527-Graphics_from_SL65_v1.vkp",
+			"mtime": 1796730910000,
+			"title": {
+				"ru": "Графика от SL65",
+				"en": "Graphics from SL65"
+			}
 		}
 	},
 	"SXG75v22": {
