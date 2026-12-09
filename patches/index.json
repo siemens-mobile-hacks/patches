@@ -90834,6 +90834,16 @@
 				"ru": "Включение функций боковых кнопок",
 				"en": "Enable sidekeys functions"
 			}
+		},
+		"11533": {
+			"id": 11533,
+			"model": "C72v22",
+			"file": "C72v22/11533-3D_Java_v1.vkp",
+			"mtime": 1796828814000,
+			"title": {
+				"ru": "Поддержка 3D в Java",
+				"en": "3D support in Java"
+			}
 		}
 	},
 	"SXG75v22": {
