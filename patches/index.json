@@ -90844,6 +90844,16 @@
 				"ru": "Поддержка 3D в Java",
 				"en": "3D support in Java"
 			}
+		},
+		"11534": {
+			"id": 11534,
+			"model": "C72v22",
+			"file": "C72v22/11534-ZIP_speedup_v1.vkp",
+			"mtime": 1796994142000,
+			"title": {
+				"ru": "Ускорение распаковки ZIP",
+				"en": "ZIP extracting speedup"
+			}
 		}
 	},
 	"SXG75v22": {
