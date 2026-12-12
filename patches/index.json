@@ -90804,16 +90804,6 @@
 				"en": "Graphics from SL65"
 			}
 		},
-		"11528": {
-			"id": 11528,
-			"model": "C72v22",
-			"file": "C72v22/11528-Video_playback_v1.vkp",
-			"mtime": 1796731986000,
-			"title": {
-				"ru": "Воспроизведение видео",
-				"en": "Enable video playback"
-			}
-		},
 		"11529": {
 			"id": 11529,
 			"model": "C72v22",
