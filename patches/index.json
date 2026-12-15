@@ -101854,6 +101854,16 @@
 				"ru": "Выбор диапазона",
 				"en": "Band selection"
 			}
+		},
+		"11536": {
+			"id": 11536,
+			"model": "A70v34",
+			"file": "A70v34/11536-Inversion_of_pressing_left_soft-but.vkp",
+			"mtime": 1797351964000,
+			"title": {
+				"ru": "Инверсия нажатия левой soft-кнопки",
+				"en": "Inversion of pressing left soft-button"
+			}
 		}
 	},
 	"S7Cv47": {
