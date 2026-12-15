@@ -101844,6 +101844,16 @@
 				"ru": "Инверсия экрана",
 				"en": "Inversion of the screen"
 			}
+		},
+		"11535": {
+			"id": 11535,
+			"model": "A70v34",
+			"file": "A70v34/11535-Band_selection.vkp",
+			"mtime": 1797351894000,
+			"title": {
+				"ru": "Выбор диапазона",
+				"en": "Band selection"
+			}
 		}
 	},
 	"S7Cv47": {

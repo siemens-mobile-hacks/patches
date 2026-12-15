@@ -1,0 +1,17 @@
+;A70v34
+;Выбор диапазона
+;Band selection
+;(c) SergSK
+;(p) Romir0o
+;Version: 
+;PatchID: 11535
+;Details: https://patches.kibab.com/patches/details.php5?id=11535
+/*
+
+*/
+
+7AEFC: A4 F4			; Разблокировка пункта
+7AEF0: 30022F02 60006000	; Правка Lang ID
+7AF58: D2AD8700 DAB08700	; Ентрик
+;------------------------- end -------------------------
+
