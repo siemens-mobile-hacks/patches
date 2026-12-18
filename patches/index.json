@@ -104670,6 +104670,16 @@
 				"ru": "Убрать отступ слева от названия пунктов в \"Аксессуарах\"",
 				"en": "Remove the indentation from the left side of the item names in \"Accessories\""
 			}
+		},
+		"11540": {
+			"id": 11540,
+			"model": "A75v41",
+			"file": "A75v41/11540-Inversion_of_pressing_left_soft-but.vkp",
+			"mtime": 1797614134000,
+			"title": {
+				"ru": "Инверсия нажатия левой soft-кнопки",
+				"en": "Inversion of pressing left soft-button"
+			}
 		}
 	}
 }
