@@ -104588,6 +104588,16 @@
 				"ru": "Показывать Скрытые Файлы в Card-Explorer'е по умолчанию",
 				"en": "Show Hidden Files In Card-Explorer By Default"
 			}
+		},
+		"11539": {
+			"id": 11539,
+			"model": "AX72v2",
+			"file": "AX72v2/11539-Inversion_of_pressing_left_soft-but.vkp",
+			"mtime": 1797613396000,
+			"title": {
+				"ru": "Инверсия нажатия левой soft-кнопки",
+				"en": "Inversion of pressing left soft-button"
+			}
 		}
 	},
 	"A75v41": {
