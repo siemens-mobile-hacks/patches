@@ -101874,6 +101874,16 @@
 				"ru": "Инверсия нажатия левой soft-кнопки",
 				"en": "Inversion of pressing left soft-button"
 			}
+		},
+		"11541": {
+			"id": 11541,
+			"model": "A70v34",
+			"file": "A70v34/11541-Increase_low_battery_work_time.vkp",
+			"mtime": 1797705756000,
+			"title": {
+				"ru": "Увеличиваем время работы разряженного аккумулятора",
+				"en": "Increase low battery work time"
+			}
 		}
 	},
 	"S7Cv47": {
