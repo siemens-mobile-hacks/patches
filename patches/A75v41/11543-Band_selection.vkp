@@ -1,0 +1,17 @@
+;A75v41
+;Выбор диапазона
+;Band selection
+;(c) SergSK
+;(p) Romir0o
+;Version: 
+;PatchID: 11543
+;Details: https://patches.kibab.com/patches/details.php5?id=11543
+/*
+
+*/
+
+C358E: A4 F4			; Разблокировка пункта
+C3582: A403A303 A700A600	; Правка Lang ID
+C35EA: 5C348C00 62378C00	; Ентрик
+;------------------------- end -------------------------
+

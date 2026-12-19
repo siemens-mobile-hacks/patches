@@ -104700,6 +104700,16 @@
 				"ru": "Увеличиваем время работы разряженного аккумулятора",
 				"en": "Increase low battery work time"
 			}
+		},
+		"11543": {
+			"id": 11543,
+			"model": "A75v41",
+			"file": "A75v41/11543-Band_selection.vkp",
+			"mtime": 1797706680000,
+			"title": {
+				"ru": "Выбор диапазона",
+				"en": "Band selection"
+			}
 		}
 	}
 }
