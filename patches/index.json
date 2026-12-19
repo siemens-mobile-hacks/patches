@@ -104690,6 +104690,16 @@
 				"ru": "Инверсия нажатия левой soft-кнопки",
 				"en": "Inversion of pressing left soft-button"
 			}
+		},
+		"11542": {
+			"id": 11542,
+			"model": "A75v41",
+			"file": "A75v41/11542-Increase_low_battery_work_time.vkp",
+			"mtime": 1797705758000,
+			"title": {
+				"ru": "Увеличиваем время работы разряженного аккумулятора",
+				"en": "Increase low battery work time"
+			}
 		}
 	}
 }
