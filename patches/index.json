@@ -35476,6 +35476,16 @@
 				"ru": "Исправление ошибки 'Ошибка в файле профиля' в Card-Explorer",
 				"en": "Fix 'Application error' in Card-Explorer"
 			}
+		},
+		"11544": {
+			"id": 11544,
+			"model": "CX75v25",
+			"file": "CX75v25/11544-Hide_Format_card__and_Eject_card.vkp",
+			"mtime": 1798044482000,
+			"title": {
+				"ru": "Скрыть пункты \"Формат. карту\" и \"Вынуть карту\" в опциях Моих файлов",
+				"en": "Hide the \"Format card\" and \"Eject card\" options in My stuff"
+			}
 		}
 	},
 	"M75v5": {

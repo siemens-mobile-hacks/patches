@@ -1,0 +1,15 @@
+;CX75v25
+;Скрыть пункты "Формат. карту" и "Вынуть карту" в опциях Моих файлов
+;Hide the "Format card" and "Eject card" options in My stuff
+;(c) Romir0o
+;Version: 
+;PatchID: 11544
+;Details: https://patches.kibab.com/patches/details.php5?id=11544
+/*
+
+*/
+
+4D9420: 7805 6705 ; Скрыть пункт "Формат. карту"
+4D943C: 7805 6705 ; Скрыть пункт "Вынуть карту"
+;------------------------- end -------------------------
+
