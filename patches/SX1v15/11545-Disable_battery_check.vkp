@@ -1,0 +1,26 @@
+;SX1v15
+;Отключение проверки контроллера батареи
+;Disable battery check
+;(c) DeepSeek
+;Version: 0.1
+;PatchID: 11545
+;Details: https://patches.kibab.com/patches/details.php5?id=11545
+/*
+Патч изменяет ветку работы E-GOLD с неизвестными батареями.
+АКБ без подключенного среднего контакта теперь не вызывают ошибку загрузки телефона и корректно отображают заряд.
+*/
+
+;SX1 sw15
+;Disable battery check
+;DeepSeek 2026
+
+87170:DA94F4A5 FABF4000
+BAD62:42F83A1EED02 FABF0000CC00
+BADF2:DA8B2AAE FABF2000
+14C124:EA30B2CB EA00B2CB
+3F0000:FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF 48802D0642F83A1EED03E014FA8B6EADE004FA8B6EAD
+3F0020:FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF 48802D0948902D0748602D05DA8B2AAEE014FA8BFCADE004FA8BFCAD
+3F0040:FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF E6FC6400DA88566ADA88047BDA94F4A5FA887871
+
+;------------------------- end -------------------------
+

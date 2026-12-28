@@ -91074,6 +91074,16 @@
 				"ru": "Выбор диапазона",
 				"en": "Band selection"
 			}
+		},
+		"11545": {
+			"id": 11545,
+			"model": "SX1v15",
+			"file": "SX1v15/11545-Disable_battery_check.vkp",
+			"mtime": 1798454280000,
+			"title": {
+				"ru": "Отключение проверки контроллера батареи",
+				"en": "Disable battery check"
+			}
 		}
 	},
 	"M81v51": {
