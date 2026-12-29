@@ -70012,6 +70012,16 @@
 				"ru": "Подрезка кучи для 16МБ RAM",
 				"en": "Cut Heap for 16MB RAM"
 			}
+		},
+		"11546": {
+			"id": 11546,
+			"model": "CX70v56",
+			"file": "CX70v56/11546-CX70v56_cpu208_ram125.vkp",
+			"mtime": 1798527646000,
+			"title": {
+				"ru": "Разгон CPU & RAM + ускорение Java",
+				"en": "Overclock CPU & RAM + fast Java"
+			}
 		}
 	},
 	"C55v24": {
